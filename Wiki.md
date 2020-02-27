@@ -1,3 +1,12 @@
+# How-To
+* VR integration is solved by SteamVR, thus you have to install it.
+* To use all locomotion techniques you need a gamepad and a position tracker mounted to the user's chest.
+* Before starting, make sure that the TorsoTracker object in the scene hierarchy is connected to the right chest tracker. (Steam VR_Tracked Object > Index > $YourTrackerID$).
+* The order of locomotion techniques, levels, and questionnaires is adaptable in the editor interface of the SessionManager.
+
+# Note
+Please contact me if you need textures for the temples, because of licenses they are not included.
+
 # External Assets
 The project uses and includes at least parts of the following external assets:
 
